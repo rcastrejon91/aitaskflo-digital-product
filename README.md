@@ -1,20 +1,23 @@
-# AiTaskFlo Digital Product
+# AITaskFlo Productivity Prompts
 
-AI-Powered Productivity Prompt Pack
+A collection of **35 prompt templates** for prioritization, planning, focus sessions, project management, and reflection.
 
-A collection of carefully crafted prompts to help users prioritize tasks, manage workflows, and boost efficiency using AI tools like ChatGPT, Claude, or Grok.
+**[Browse the prompt collection](prompts.md)**
 
-## Product Details
+## Use the collection
 
-- 50+ ready-to-use prompts
-- Categories: Task Prioritization, Daily Planning, Project Management, Focus Sessions
-- Instant digital download
-- Price: $27
+Choose a template, replace its bracketed placeholders, and paste it into your preferred AI chat tool. Review generated suggestions against your actual constraints.
 
-## Status
+## Repository contents
 
-Building phase. Landing page and product files in progress.
+- `prompts.md`: the available prompt collection.
+- `index.html`: a draft landing page.
+- `execution-log.md`: historical development notes.
 
-Target: $1000/week revenue through sales on Payhip/Gumroad once authorized.
+The prompt collection is available here for browsing. The landing page is a draft, and this repository does not establish an active checkout or purchase flow.
 
-Repo: https://github.com/rcastrejon91/aitaskflo-digital-product
+## Contact
+
+Have a project or collaboration in mind? [Contact Ricardo](https://github.com/rcastrejon91/aitaskflo-platform/issues/new?template=project-inquiry.yml). GitHub sign-in is required, and inquiries are public; keep the first message to a non-sensitive project summary.
+
+[Explore more projects](https://github.com/rcastrejon91/aitaskflo-platform)
